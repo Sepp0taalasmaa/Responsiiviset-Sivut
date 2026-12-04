@@ -77,6 +77,14 @@ table {
     margin-top: 10px;
 }
 
+ul li {
+    margin-left: 40px;
+}
+
+ul p {
+    margin-top: 5px;
+}
+
 
 th, td {
     border: 1px solid;
