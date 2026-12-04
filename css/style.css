@@ -79,10 +79,12 @@ table {
 
 ul li {
     margin-left: 40px;
+    
 }
 
 ul p {
     margin-top: 5px;
+    padding: 5px;
 }
 
 
